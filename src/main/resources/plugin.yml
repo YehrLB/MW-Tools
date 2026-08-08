@@ -1,0 +1,48 @@
+name: MultiWorlds
+main: com.yehrlb.mw.MultiWorldsPlugin
+version: "1.0.0"
+api: ["1.0.0"]
+author: YehrLB
+description: Multi-world tool for builders and map makers. Made for Nukkit MOT.
+
+commands:
+  mwcreate:
+    description: Create a new world
+    usage: '/mwcreate "world_name" flat|default'
+    permission: multiworlds.admin
+  mwdelete:
+    description: Delete an extra world
+    usage: '/mwdelete "world_name"'
+    permission: multiworlds.admin
+  mwsave:
+    description: Save and unload a world without deleting
+    usage: '/mwsave "world_name"'
+    permission: multiworlds.admin
+  mwplayer:
+    description: Grant or revoke world access
+    usage: '/mwplayer add|remove "player" "world"'
+    permission: multiworlds.admin
+  mwlist:
+    description: List worlds and access
+    usage: "/mwlist"
+    permission: multiworlds.use
+  mwhelp:
+    description: MultiWorlds help
+    usage: "/mwhelp"
+    permission: multiworlds.use
+  mwgo:
+    description: Teleport to a world you can enter
+    usage: '/mwgo "world_name"'
+    permission: multiworlds.use
+  mwlang:
+    description: Plugin language
+    usage: "/mwlang <en|uk|ru>"
+    permission: multiworlds.admin
+
+permissions:
+  multiworlds.use:
+    description: List worlds, help, and /mwgo
+    default: true
+  multiworlds.admin:
+    description: Create/delete worlds and manage access
+    default: op
